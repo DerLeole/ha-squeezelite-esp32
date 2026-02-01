@@ -2,6 +2,7 @@
   "domain": "squeezelite_esp32",
   "name": "Squeezelite-ESP32",
   "documentation": "https://github.com/DerLeole/ha-squeezelite-esp32",
+  "issue_tracker": "https://github.com/DerLeole/ha-squeezelite-esp32/issues",
   "requirements": ["httpx>=0.21.0"],
   "dependencies": [],
   "codeowners": ["@DerLeole"],
