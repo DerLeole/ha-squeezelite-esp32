@@ -1,0 +1,11 @@
+{
+  "domain": "squeezelite_esp32",
+  "name": "Squeezelite-ESP32",
+  "documentation": "https://github.com/DerLeole/ha-squeezelite-esp32",
+  "requirements": ["httpx>=0.21.0"],
+  "dependencies": [],
+  "codeowners": ["@DerLeole"],
+  "version": "1.0.0",
+  "iot_class": "local_polling",
+  "config_flow": true
+}
